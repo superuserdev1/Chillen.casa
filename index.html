@@ -10,6 +10,9 @@
   <meta property="og:url" content="https://chillen.casa/">
   <title>chillen.casa — lo nuestro, en un solo lugar</title>
   <link rel="canonical" href="https://chillen.casa/">
+  <link rel="alternate" hreflang="es" href="https://chillen.casa/">
+  <link rel="alternate" hreflang="en" href="https://chillen.casa/en">
+  <link rel="alternate" hreflang="x-default" href="https://chillen.casa/">
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
@@ -19,7 +22,10 @@
   <div class="sky">
     <header class="site-shell nav">
       <a class="brand" href="/" aria-label="chillen.casa, inicio"><img src="/assets/mark.svg" alt="" width="44" height="44"><span>chillen.casa</span></a>
-      <button class="light" id="luz" type="button">Apagar el sol</button>
+      <div class="controls">
+        <button class="light" id="luz" type="button">Apagar el sol</button>
+        <nav class="bubble" aria-label="Idioma"><a href="/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/en/" hreflang="en" lang="en">English</a></nav>
+      </div>
     </header>
     <div class="site-shell hero" id="inicio">
       <h1>Internet también puede sentirse como casa.</h1>

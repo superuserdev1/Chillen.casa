@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff8f3f">
+  <meta name="description" content="Email addresses and one-time notes for our people.">
+  <meta property="og:title" content="chillen.casa">
+  <meta property="og:description" content="Email addresses and one-time notes for our people.">
+  <meta property="og:url" content="https://chillen.casa/en">
+  <title>chillen.casa — our things, under one roof</title>
+  <link rel="canonical" href="https://chillen.casa/en">
+  <link rel="alternate" hreflang="es" href="https://chillen.casa/">
+  <link rel="alternate" hreflang="en" href="https://chillen.casa/en">
+  <link rel="alternate" hreflang="x-default" href="https://chillen.casa/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inicio">Skip to content</a>
+  <div class="sky">
+    <header class="site-shell nav">
+      <a class="brand" href="/en/" aria-label="chillen.casa, home"><img src="/assets/mark.svg" alt="" width="44" height="44"><span>chillen.casa</span></a>
+      <div class="controls">
+        <button class="light" id="luz" type="button">Turn off the sun</button>
+        <nav class="bubble" aria-label="Language"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en" aria-current="page">English</a></nav>
+      </div>
+    </header>
+    <div class="site-shell hero" id="inicio">
+      <h1>The internet can feel like home too.</h1>
+      <p class="lead">An address with your name and notes that can be read only once. For friends, with no noise and no showing off.</p>
+    </div>
+    <div class="sun" aria-hidden="true"></div>
+    <div class="roof">
+      <p><strong>Up in the attic, just ideas:</strong> sending big files, a calendar for our plans and a travel album.</p>
+    </div>
+  </div>
+
+  <main>
+    <div class="house">
+      <section class="room room--mail" id="pedir" aria-labelledby="t-correo">
+        <div>
+          <h2 id="t-correo">Put your name on the mailbox</h2>
+          <p>People write to this address and it reaches the inbox you already use. Nothing to install.</p>
+          <form id="form-nombre" action="mailto:hola@chillen.casa" method="get">
+            <label for="nombre">Your name or nickname</label>
+            <input id="nombre" name="nombre" type="text" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="vista ayuda">
+            <p class="address" id="vista" aria-live="polite"><span id="vista-nombre">your.name</span><wbr><b>@chillen.casa</b></p>
+            <button class="button" type="submit">Ask for this address</button>
+          </form>
+          <p class="note" id="ayuda">Your email app opens with the request written for you. If it doesn't, write to <a href="mailto:hola@chillen.casa">hola@chillen.casa</a>. Don't make it the only way to recover important accounts.</p>
+        </div>
+        <svg class="art" viewBox="0 0 260 330" aria-hidden="true">
+          <rect x="118" y="190" width="24" height="140" fill="#7a3b12"/>
+          <path d="M20 200V110a60 60 0 0 1 60-60h110a50 50 0 0 1 50 50v100z" fill="#1d1830"/>
+          <path d="M20 200V110a52 52 0 0 1 104 0v90z" fill="#3a3157"/>
+          <rect x="206" y="14" width="12" height="96" rx="6" fill="#fff4e3"/>
+          <path d="M218 14h34l-9 17 9 17h-34z" fill="#ff4f7b"/>
+          <g transform="rotate(-8 72 130)"><rect x="34" y="104" width="78" height="54" rx="5" fill="#fff4e3"/><path d="m36 108 37 29 37-29" fill="none" stroke="#1d1830" stroke-width="5" stroke-linejoin="round"/></g>
+          <rect x="132" y="128" width="100" height="36" rx="6" fill="#ffd24a"/>
+          <text id="placa" x="182" y="152" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="800" font-size="17" fill="#1d1830">your.name</text>
+        </svg>
+      </section>
+
+      <section class="room room--nota" id="nota" aria-labelledby="t-nota">
+        <div>
+          <h2 id="t-nota">A note that burns once read</h2>
+          <p>Write something and send the link. Whoever opens it reads it once, then the note is destroyed. It's encrypted, and you can add a password.</p>
+          <a class="button" href="https://nota.hardtocrack.link/?lang=en" rel="noreferrer">Write a note</a>
+          <p class="note">It's still being tested: don't put anything important in it yet.</p>
+        </div>
+        <svg class="art" viewBox="0 0 340 210" aria-hidden="true">
+          <rect x="20" y="150" width="300" height="16" rx="4" fill="#1d1830"/><path d="M50 166h16v44H50zM274 166h16v44h-16z" fill="#1d1830"/>
+          <g transform="rotate(-5 150 96)"><path d="M92 34h112v84l-30 32H92z" fill="#fff4e3"/><path d="M110 60h74M110 80h74M110 100h44" stroke="#1d1830" stroke-width="7" stroke-linecap="round"/></g>
+          <path d="M214 150c-34 0-46-24-34-46 6 8 12 8 14 2 4-18 10-30 28-44 0 18 26 30 26 58 0 18-14 30-34 30z" fill="#ff4f7b"/>
+          <path d="M214 150c-17 0-24-13-17-25 5 4 9 2 12-4 3-7 5-12 8-16 2 10 14 17 14 29 0 9-6 16-17 16z" fill="#ffd24a"/>
+        </svg>
+      </section>
+
+      <section class="room room--sala" aria-labelledby="t-idea">
+        <svg class="art" viewBox="0 0 520 300" aria-hidden="true">
+          <rect x="196" y="22" width="112" height="112" rx="8" fill="#1d1830"/><rect x="208" y="34" width="88" height="88" fill="#fff4e3"/>
+          <path d="M252 46 226 68v32a9 9 0 0 0 9 9h34a9 9 0 0 0 9-9V68z" fill="#ff8f3f"/>
+          <path d="M452 300V112" stroke="#1d1830" stroke-width="10"/><path d="M416 112h72l-18-56h-36z" fill="#fff4e3"/><path d="M424 292h56v8h-56z" fill="#1d1830"/>
+          <path d="M110 244v-68a28 28 0 0 1 28-28h228a28 28 0 0 1 28 28v68z" fill="#ff4f7b"/>
+          <path d="M92 196a26 26 0 0 1 26 26v16h268v-16a26 26 0 0 1 52 0v40a16 16 0 0 1-16 16H82a16 16 0 0 1-16-16v-40a26 26 0 0 1 26-26z" fill="#d9305d"/>
+          <path d="M98 278h14v22H98zM392 278h14v22h-14z" fill="#1d1830"/>
+          <rect x="146" y="176" width="54" height="54" rx="10" fill="#ffd24a" transform="rotate(-12 173 203)"/>
+          <path d="M18 254h44l-7 46H25z" fill="#ff8f3f"/><path d="M40 254c-2-40-34-48-34-78 26 4 36 24 36 44 0-26 6-48 28-58 4 34-22 54-26 92z" fill="#1d1830"/>
+        </svg>
+        <div>
+          <h2 id="t-idea">Less platform, more belonging</h2>
+          <p>This doesn't compete with your apps. It's a small place, looked after by someone you trust and kept for close friends.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="ground" id="hardtocrack" aria-labelledby="t-taller">
+      <div class="cellar">
+        <div>
+          <h2 id="t-taller">There's a workshop in the basement</h2>
+          <p>It's HardToCrack, the company run by whoever looks after this house. It prepares private phones in Madrid, and the notes come from there too. Come down for a look, no strings attached.</p>
+          <svg class="art" viewBox="0 0 420 220" aria-hidden="true">
+            <path d="M210 0v34" stroke="#fff4e3" stroke-width="5"/><path d="M172 64a38 30 0 0 1 76 0z" fill="#ffd24a"/><path d="M180 64h60l70 106H110z" fill="#ffd24a" opacity=".16"/>
+            <rect x="20" y="168" width="380" height="16" rx="4" fill="#ff8f3f"/><path d="M48 184h16v36H48zM356 184h16v36h-16z" fill="#ff8f3f"/>
+            <rect x="180" y="84" width="58" height="84" rx="10" fill="#fff4e3"/><rect x="187" y="92" width="44" height="68" rx="4" fill="#0b1018"/>
+            <path d="M200 124v-7a9 9 0 0 1 18 0v7" fill="none" stroke="#23b8ff" stroke-width="5"/><rect x="195" y="123" width="28" height="21" rx="4" fill="#20e38c"/>
+            <path d="M76 168v-40h40v40z" fill="#ff4f7b"/><path d="M88 128V92M104 128v-26" stroke="#fff4e3" stroke-width="7" stroke-linecap="round"/>
+            <path d="M286 160h62" stroke="#23b8ff" stroke-width="12" stroke-linecap="round"/><path d="M266 160h22" stroke="#fff4e3" stroke-width="5"/>
+          </svg>
+        </div>
+        <ul>
+          <li><a href="https://hardtocrack.com/en/" rel="noreferrer"><strong>Pixel phones with GrapheneOS</strong><span>Installed, checked and ready to use. Sold in Spain only for now</span></a></li>
+          <li><a href="https://hardtocrack.com/en/install-grapheneos-yourself/" rel="noreferrer"><strong>Install GrapheneOS yourself</strong><span>The official installer compared with our service</span></a></li>
+          <li><a href="https://hardtocrack.com/en/faq/" rel="noreferrer"><strong>Questions and answers</strong><span>What to know before choosing a private phone</span></a></li>
+        </ul>
+      </div>
+      <footer class="site-shell">
+        <span>Made slowly, for friends</span>
+        <nav aria-label="Legal"><a href="/en/privacy/">Privacy and legal notice</a><a href="mailto:hola@chillen.casa">hola@chillen.casa</a></nav>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
