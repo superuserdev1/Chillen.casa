@@ -1,112 +1,87 @@
 <!doctype html>
 <html lang="es">
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff9f1">
-  <meta name="description" content="Correo personal y servicios privados para nuestra gente. Bienvenido a chillen.casa.">
+  <meta name="description" content="Direcciones de correo y notas de un solo uso para nuestra gente.">
+  <meta property="og:title" content="chillen.casa">
+  <meta property="og:description" content="Direcciones de correo y notas de un solo uso para nuestra gente.">
+  <meta property="og:url" content="https://chillen.casa/">
   <title>chillen.casa — lo nuestro, en un solo lugar</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://chillen.casa/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#inicio">Saltar al contenido</a>
   <header class="site-shell nav">
-    <a class="brand" href="#inicio" aria-label="chillen.casa, inicio"><img src="assets/logo.svg" alt="chillen.casa"></a>
+    <a class="brand" href="/" aria-label="chillen.casa, inicio"><img src="/assets/mark.svg" alt="" width="40" height="40"><span>chillen<b>.casa</b></span></a>
     <nav class="nav-links" aria-label="Navegación principal">
-      <a href="#servicios">La casa</a>
-      <a href="#idea">La idea</a>
-      <a class="button" href="mailto:hola@chillen.casa?subject=Quiero%20mi%20correo%20chillen.casa">Pedir mi correo</a>
+      <a href="#correo">Correo</a>
+      <a href="#nota">Nota</a>
+      <a class="button button--small" href="#pedir">Pedir mi correo</a>
     </nav>
   </header>
 
   <main id="inicio">
     <section class="site-shell hero">
       <div>
-        <p class="eyebrow">Un espacio para nuestra gente</p>
         <h1>Internet también puede sentirse como <span>casa.</span></h1>
-        <p class="lead">Correo personal y pequeños servicios privados para amigos. Sin ruido, sin postureo y con nombres que sí se recuerdan.</p>
-        <div class="hero-actions">
-          <a class="button" href="mailto:hola@chillen.casa?subject=Quiero%20mi%20correo%20chillen.casa">Quiero nombre@chillen.casa <span aria-hidden="true">↗</span></a>
-          <a class="button button--soft" href="#servicios">Ver qué habrá</a>
-        </div>
+        <p class="lead">Una dirección con tu nombre y notas que se leen una sola vez. Para amigos, sin ruido y sin postureo.</p>
       </div>
 
-      <aside class="mail-card" aria-label="Ejemplo de dirección de correo">
-        <img class="mini-logo" src="assets/mark.svg" alt="">
-        <h2>Tu rincón digital.</h2>
-        <p>Una dirección sencilla, personal y fácil de compartir.</p>
-        <span class="address">tu.nombre<span>@chillen.casa</span></span>
-        <span class="tiny">Disponible por invitación.</span>
-      </aside>
-    </section>
-
-    <section class="site-shell section" id="servicios">
-      <div class="section-head">
-        <h2>Una casa pequeña, pero bien puesta.</h2>
-        <p>Empezamos por el correo. El resto llegará solo si de verdad nos hace la vida más fácil.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <span class="icon" aria-hidden="true">✉️</span>
-          <h3>Correo personal</h3>
-          <p>Tu nombre, una dirección limpia y una bandeja protegida para usarla de verdad.</p>
-          <span class="status status--open">Primera utilidad</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true">📦</span>
-          <h3>Chillen Drop</h3>
-          <p>Enviar fotos y archivos grandes entre amigos mediante enlaces privados y temporales.</p>
-          <span class="status">En preparación</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true">🗓️</span>
-          <h3>Planes</h3>
-          <p>Un calendario común para cenas, viajes, cumpleaños y esos planes que nunca caben en el chat.</p>
-          <span class="status">En preparación</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true">📷</span>
-          <h3>Álbum compartido</h3>
-          <p>Fotos de viajes y encuentros en un espacio nuestro, ordenadas y sin compresión innecesaria.</p>
-          <span class="status">En preparación</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true">🔗</span>
-          <h3>Enlaces de la casa</h3>
-          <p>Accesos rápidos a recursos, recomendaciones y servicios que compartimos.</p>
-          <span class="status">En preparación</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true">🔐</span>
-          <h3>Acceso privado</h3>
-          <p>Una sola puerta para entrar en los servicios de la casa sin convertirlo en otra red social.</p>
-          <span class="status">Más adelante</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="site-shell section" id="idea">
-      <div class="manifesto">
-        <h2>Menos plataforma.<br>Más pertenencia.</h2>
-        <p>chillen.casa no quiere competir con tus aplicaciones. Quiere ser la dirección común que las conecta: sencilla para quien la usa, cuidada por alguien de confianza y reservada para el círculo cercano.</p>
-      </div>
-    </section>
-
-    <section class="site-shell section">
-      <div class="cta">
+      <form class="door" id="pedir" action="mailto:hola@chillen.casa" method="get">
         <h2>¿Qué nombre quieres en la puerta?</h2>
-        <p>Escríbenos con dos o tres opciones. Las direcciones se asignan personalmente para evitar duplicados y mantener la casa ordenada.</p>
-        <a class="button" href="mailto:hola@chillen.casa?subject=Solicitud%20de%20correo%20chillen.casa&body=Mis%20opciones%20de%20direcci%C3%B3n%20son%3A%0A1.%20%0A2.%20%0A3.%20">Solicitar dirección <span aria-hidden="true">↗</span></a>
+        <label for="nombre">Tu nombre o apodo</label>
+        <input id="nombre" name="nombre" type="text" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="vista ayuda">
+        <p class="address" id="vista" aria-live="polite"><span id="vista-nombre">tu.nombre</span><wbr><b>@chillen.casa</b></p>
+        <button class="button" type="submit">Pedir esta dirección</button>
+        <p class="tiny" id="ayuda">Se abre tu correo con la petición escrita. Te contestamos si está libre. Si no se abre, escribe a <a href="mailto:hola@chillen.casa">hola@chillen.casa</a>.</p>
+      </form>
+    </section>
+
+    <section class="site-shell use" aria-label="Lo que ya puedes usar">
+      <article class="room room--mail" id="correo">
+        <h2>Tu correo, con nombre de casa</h2>
+        <p>La gente te escribe a tu nombre @chillen.casa y tú lo recibes en el buzón que ya usas. No hay que instalar nada ni estrenar otra bandeja.</p>
+        <p class="note">No la pongas como única forma de recuperar cuentas importantes, como la del banco: depende de que la casa siga en pie.</p>
+        <a class="more" href="#pedir">Elegir mi nombre</a>
+      </article>
+
+      <article class="room room--nota" id="nota">
+        <h2>Notas que se leen una vez</h2>
+        <p>Escribes algo, mandas el enlace y, al abrirlo, la nota se destruye. Se cifra en tu navegador y puedes ponerle contraseña. Va bien para la clave del wifi o el código del portal.</p>
+        <p class="note">Está en pruebas: no metas nada importante todavía.</p>
+        <a class="button" href="https://nota.hardtocrack.link/?lang=es" rel="noreferrer">Escribir una nota</a>
+      </article>
+    </section>
+
+    <section class="site-shell idea" id="idea">
+      <h2>Menos plataforma. Más pertenencia.</h2>
+      <div>
+        <p>chillen.casa no quiere competir con tus aplicaciones. Es un sitio pequeño, cuidado por alguien de confianza y reservado para el círculo cercano.</p>
+        <p>Nos rondan más ideas: enviar archivos grandes, un calendario para los planes y un álbum de los viajes. Llegarán solo si de verdad nos hacen la vida más fácil.</p>
       </div>
+    </section>
+
+    <section class="site-shell htc" id="hardtocrack">
+      <div>
+        <h2>De los mismos que HardToCrack</h2>
+        <p>Quien cuida esta casa también lleva HardToCrack, una empresa de Madrid que prepara móviles privados. Las notas salen de ahí. Si te interesa el tema, echa un vistazo. Y si no, la casa es igual de tuya.</p>
+      </div>
+      <ul>
+        <li><a href="https://hardtocrack.com/guia" rel="noreferrer"><strong>Móviles Pixel con GrapheneOS</strong><span>Instalados, comprobados y listos para usar</span></a></li>
+        <li><a href="https://hardtocrack.com/libro" rel="noreferrer"><strong>Tu privacidad, paso a paso</strong><span>El libro de guías, próximamente a la venta</span></a></li>
+        <li><a href="https://hardtocrack.com/blog" rel="noreferrer"><strong>Blog de privacidad</strong><span>Artículos para leer sin comprar nada</span></a></li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-shell">
-    <img src="assets/logo.svg" alt="chillen.casa">
-    <span>Hecho con calma para amigos · <span id="year"></span></span>
+    <span>Hecho con calma para amigos</span>
+    <nav aria-label="Legal"><a href="/privacidad/">Privacidad y aviso legal</a><a href="mailto:hola@chillen.casa">hola@chillen.casa</a></nav>
   </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
