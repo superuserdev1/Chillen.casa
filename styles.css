@@ -44,7 +44,7 @@ h1 { max-width: 12.5ch; font-size: clamp(3rem, 8.6vw, 7rem); line-height: .95; }
 .roof { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: center; width: min(1240px, 100%); height: clamp(200px, 22vw, 260px); margin-inline: auto; padding: 0 24px 26px; background: var(--roof); color: #fff; clip-path: polygon(50% 0, 100% 100%, 0 100%); text-align: center; }
 .roof p { max-width: 31rem; font-size: 1.05rem; line-height: 1.4; }
 
-main { background: linear-gradient(var(--sky) 0 0); transition: background .5s; }
+main:not(.legal) { background: var(--sky); transition: background .5s; }
 .house { width: var(--w); margin-inline: auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; padding: 16px 16px 0; background: var(--wall); }
 .room { position: relative; display: grid; padding: 44px 40px 0; border-bottom: 16px solid rgba(29, 24, 48, .22); }
 .room p { margin-top: 14px; }
