@@ -70,9 +70,11 @@ main:not(.legal) { background: var(--sky); transition: background .5s; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 26px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: 750 1.125rem/1.2 Figtree, sans-serif; text-decoration: none; cursor: pointer; }
 .button:hover { background: #43376b; }
 
-.room--nota { align-content: space-between; gap: 28px; background: var(--pink); }
-.room--nota .button { margin-top: 22px; }
-.room--nota .art { max-width: 360px; margin-inline: auto; }
+.room--temporal, .room--nota { align-content: space-between; gap: 28px; }
+.room--temporal { background: #ffecaa; }
+.room--nota { background: var(--pink); }
+.room--temporal .button, .room--nota .button { margin-top: 22px; }
+.room--temporal .art, .room--nota .art { max-width: 360px; margin-inline: auto; }
 
 .room--sala { grid-column: 1 / -1; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: end; background: var(--mint); }
 .room--sala > div { align-self: center; padding-bottom: 40px; }
@@ -96,6 +98,11 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .legal h2 { margin: 36px 0 8px; font-size: 1.6rem; }
 .legal p { margin-bottom: 12px; }
 
+@media (min-width: 901px) {
+  .house--temporal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .house--temporal .room--mail { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) 30%; gap: 8%; }
+  .house--temporal .room--mail .art { max-width: 280px; justify-self: center; }
+}
 @media (max-width: 900px) {
   .house, .room--sala, .cellar { grid-template-columns: minmax(0, 1fr); }
   .room--sala { gap: 8px; }
@@ -120,6 +127,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
   .room--mail > div { padding-bottom: 20px; }
   .room--mail .art { width: 170px; margin-inline: auto; }
   .button { width: 100%; }
+  .room--temporal .button { padding-inline: 12px; text-align: center; }
   .cellar { padding: 44px 16px 36px; border-width: 0 10px 10px; }
 }
 @media (max-width: 345px) { .brand span { display: none; } }
